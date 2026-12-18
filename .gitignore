@@ -1,0 +1,33 @@
+﻿# Visual Studio temporary & cache folders
+*.vs/
+/v18/
+
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ipch/
+../x64
+# Visual Studio user-specific & build artifacts
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+.suo
+*.vidx
+*.db
+*.VC.db
+*.ipch
+*.obj
+*.tlog
+*.lastbuildstate
+*.idb
+*.pdb
+*.ilk
+*.exp
+*.json
+*.lib
+*.exe
+*.dll
+*.vcxproj
+*.vcxproj.filters
